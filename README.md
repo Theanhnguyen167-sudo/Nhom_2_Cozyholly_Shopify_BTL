@@ -1,0 +1,1 @@
+# cozyhollys-shopify-theme
