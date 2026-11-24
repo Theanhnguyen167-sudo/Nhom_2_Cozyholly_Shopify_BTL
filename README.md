@@ -1,4 +1,4 @@
-# COZYHOLLYS — E-Commerce Website & AI Agent Ecosystem
+# NHÓM 2 — COZYHOLLYS | E-Commerce Website & AI Agent Ecosystem
 
 **Dự án xây dựng website thương mại điện tử và ứng dụng AI Prompt Engineering trong hoạt động kinh doanh, marketing và sản xuất nội dung số.**
 
@@ -122,10 +122,10 @@ Các Agent được phân chia theo chức năng để hỗ trợ từng giai đ
 
 ## 8. Thông tin dự án
 
-**Project:** cozyhollys  
+**Project:** Nhóm 2 — cozyhollys  
 **Website:** https://www.cozyhollys.store  
 **Category:** E-Commerce · Artificial Intelligence · Prompt Engineering · Social Media Marketing
 
 ---
 
-*cozyhollys — E-Commerce & AI Prompt Engineering Project.*
+*Nhóm 2 — cozyhollys | E-Commerce & AI Prompt Engineering Project.*
