@@ -3,7 +3,8 @@
 **Purpose:** Build an auditable AI Prompt Engineering and AI Skills submission for Muse AI, the Christmas social content agent serving cozyhollys' US market.
 
 ## Included
-- **Master agent instructions:** [MASTER_PROMPT.md](MASTER_PROMPT.md)
+- **Master Prompt (full setup instructions):** [MASTER_PROMPT.md](MASTER_PROMPT.md)
+- **Expanded implementation guidance:** [MASTER_PROMPT_EXPANDED.md](MASTER_PROMPT_EXPANDED.md)
 - **Eight detailed skills:** one [SKILL.md](skills/06-christmas-visual-design/SKILL.md)
 - **Copy-ready execution prompts:** [prompts/](prompts/)
 - **Daily workflow, owner approval, QA, queue schema:** [workflows/](workflows/)
