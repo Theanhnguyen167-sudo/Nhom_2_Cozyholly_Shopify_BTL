@@ -3,7 +3,6 @@ name: viral-content-research
 description: "Identify real, current US Christmas creative signals from sources that the agent can legitimately access and measure; never invent virality."
 version: "1.0.0-cozyhollys"
 agent: "Muse AI"
-source_classification: "adapted from owner Muse module 02 plus documented project refinements"
 ---
 
 # SKILL 02 — Daily Christmas Viral Content Research
@@ -41,11 +40,6 @@ When Facebook group access is missing, use accessible sources or evergreen origi
 ```text
 Run a source-backed US Christmas content trend scan for [DATE]. Examine only authorized accessible sources, record 10–15 candidates if available, cite actual post URLs and observed metrics, score their brand relevance, and recommend five independent cozyhollys angles. Clearly label all unverifiable evidence.
 ```
-
-## Provenance
-- Original requirement: **MODULE 02** in [cozyhollys owner Google Doc](https://docs.google.com/document/d/1n-uPTPlRtnk987hRpnvr9T5LUaCE6lwIM-0hfiyVVj0/edit).
-- Expanded editorial/visual/QA rules: project-specific refinements described in [SOURCES_AND_PROVENANCE.md](../../SOURCES_AND_PROVENANCE.md).
-- This is **not an upstream GitHub skill**, nor a certified Muse runtime installation.
 
 ## Hard rules inherited from the master prompt
 

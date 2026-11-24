@@ -3,7 +3,6 @@ name: content-approval-gate
 description: "Guarantee owner approval for exact immutable post versions, preserving destination, caption, artwork and scheduled time."
 version: "1.0.0-cozyhollys"
 agent: "Muse AI"
-source_classification: "adapted from owner Muse module 07 plus documented project refinements"
 ---
 
 # SKILL 07 — Human Approval and Version-Control Gate
@@ -42,11 +41,6 @@ No verified identity/queue/publisher gate: DRAFT_ONLY. Ambiguous approval: NEEDS
 ```text
 Prepare an owner approval packet for [DATE] with exactly three image posts. Show full immutable caption/image/alt text, Page ID, 03:00/19:00/22:00 Asia/Ho_Chi_Minh slots, version hashes and source notes. Never schedule/publish unless the exact version is explicitly approved by the authorized owner.
 ```
-
-## Provenance
-- Original requirement: **MODULE 07** in [cozyhollys owner Google Doc](https://docs.google.com/document/d/1n-uPTPlRtnk987hRpnvr9T5LUaCE6lwIM-0hfiyVVj0/edit).
-- Expanded editorial/visual/QA rules: project-specific refinements described in [SOURCES_AND_PROVENANCE.md](../../SOURCES_AND_PROVENANCE.md).
-- This is **not an upstream GitHub skill**, nor a certified Muse runtime installation.
 
 ## Hard rules inherited from the master prompt
 

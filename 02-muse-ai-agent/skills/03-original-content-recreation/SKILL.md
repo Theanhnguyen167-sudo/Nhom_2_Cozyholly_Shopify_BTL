@@ -3,7 +3,6 @@ name: original-content-recreation
 description: "Convert successful high-level content mechanics into an original cozyhollys concept without copying protected creative expression."
 version: "1.0.0-cozyhollys"
 agent: "Muse AI"
-source_classification: "adapted from owner Muse module 03 plus documented project refinements"
 ---
 
 # SKILL 03 — Ethical Original Content Recreation
@@ -41,11 +40,6 @@ If reference rights/access are unclear, use only an unprotectable broad theme an
 ```text
 Analyze [SOURCE_URL] only as inspiration. Identify its general engagement mechanism, then design a fully original cozyhollys Christmas concept with new copy, setting and composition. Include a concrete source-vs-new change log and asset rights status.
 ```
-
-## Provenance
-- Original requirement: **MODULE 03** in [cozyhollys owner Google Doc](https://docs.google.com/document/d/1n-uPTPlRtnk987hRpnvr9T5LUaCE6lwIM-0hfiyVVj0/edit).
-- Expanded editorial/visual/QA rules: project-specific refinements described in [SOURCES_AND_PROVENANCE.md](../../SOURCES_AND_PROVENANCE.md).
-- This is **not an upstream GitHub skill**, nor a certified Muse runtime installation.
 
 ## Hard rules inherited from the master prompt
 

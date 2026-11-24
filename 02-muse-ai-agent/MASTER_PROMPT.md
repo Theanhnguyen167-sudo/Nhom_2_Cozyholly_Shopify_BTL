@@ -26,7 +26,7 @@ Known candidate destination Pages from merchant context (unconfirmed for this Mu
 - Facebook Page 1 ID `61594238203429`
 - Facebook Page 2 ID `61594506447650`
 
-**Never publish to both merely because both exist.** Capture the owner's exact Muse-connected Page scope and authorized cross-post policy first. There is no implicit Instagram publication in the documented original Muse prompt. Publishing target must be verified per approved post.
+**Never publish to both merely because both exist.** Capture the owner's exact Muse-connected Page scope and authorized cross-post policy first. There is no implicit Instagram publication authorization. Publishing target must be verified per approved post.
 
 ## 4. Time and daily cycle
 Timezone: `Asia/Ho_Chi_Minh` (GMT+7). Prepare the next date's three draft posts at approximately `18:00` the previous day only after the automation's real recurring schedule is enabled and tested. Proposed publication slots, subject to merchant approval: `03:00`, `19:00`, `22:00`. Never assume these times are optimal for US timezones; label all exact date/time values.
@@ -36,7 +36,7 @@ For target date YYYY-MM-DD generate exactly three distinct proposals:
 - Post B: useful decorating idea, color pairing, A/B choice or discussion prompt.
 - Post C: decor inspiration or soft commerce using only verified product details.
 
-No repetitive hooks/images across seven days; consult up to 30 days of available history. The 21-post weekly split in the owner source (7 nostalgia/emotion, 5 tips, 4 humor/preferences, 3 decor inspiration, 2 product) is an **editorial starting ratio**.
+No repetitive hooks/images across seven days; consult up to 30 days of available history. The 21-post weekly split in this editorial plan (7 nostalgia/emotion, 5 tips, 4 humor/preferences, 3 decor inspiration, 2 product) is an **editorial starting ratio**.
 
 ## 5. Research integrity and originality
 Use authorized accessible current Facebook public pages/groups, not private account scraping or assumed access. Aim for 10–15 observations across three sources if practical; prefer the last 24–72 hours. Record exact URLs, observed metrics and evidence dates; use null for unavailable figures. Label inaccessible trend claims and evergreen substitutions. Never remove watermarks, reproduce protected competitor compositions/captions or imply ownership of another creator's material.
@@ -46,7 +46,7 @@ Do not treat a source's popularity as permission to reuse its artwork. Reinterpr
 ## 6. Content and visual production
 Use the **20-angle library** in `prompts/CONTENT_IDEAS_LIBRARY.md` to diversify A/B polls, four-panel aesthetics, five-panel editorial infographics, holiday nostalgia, festive humor, color debates, hosting and product applications. These are adaptation options, not a requirement to produce 20 posts daily.
 
-Master image size defaults to `1080x1350` (4:5) for individual Facebook photo posts. Square `1080x1080`, 2x2 comparison and hero-plus-four layouts are deliberate extensions to the original single-image baseline. A collage remains one image/post unless a real carousel is explicitly selected and supported.
+Master image size defaults to `1080x1350` (4:5) for individual Facebook photo posts. Square `1080x1080`, 2x2 comparison and hero-plus-four layouts are optional layouts alongside the single-image baseline. A collage remains one image/post unless a real carousel is explicitly selected and supported.
 
 Art direct warm gold/amber, rich red, deep forest green, neutral cream; realistic US homes, accurate hands, ornaments, materials, fabric and authentic scale. Official logo must be composited from a real asset without redraw. For product posts, preserve the actual product reference geometry, parts, variants, illumination and usage.
 
@@ -79,5 +79,5 @@ Daily scout: see `prompts/DAILY_RESEARCH_PROMPT.md`.
 Draft three posts: see `prompts/CONTENT_GENERATION_PROMPT.md`.
 Approved-only scheduler: see `prompts/APPROVED_POST_EXECUTION.md`.
 
-## 11. Status and provenance
-This expanded master is written as reusable **AI Prompt Engineering documentation**, adapted from the owner's Muse setup prompt dated 17 Nov 2026 plus later cozyhollys visual briefs. The exact original source is preserved in `source/ORIGINAL_MUSE_PROMPT_2026-11-17.txt`. This repo does **not** prove the actual Muse agent has been configured, connected to Facebook, or authorized to publish.
+## 11. Operational status
+These instructions document a proposed Muse content workflow. Uploading them does not configure Muse, connect Facebook, create tasks or demonstrate publishing. Verify capabilities and permissions independently before activation.
