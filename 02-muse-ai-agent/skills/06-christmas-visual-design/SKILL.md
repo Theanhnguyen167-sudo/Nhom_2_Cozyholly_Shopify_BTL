@@ -3,7 +3,6 @@ name: christmas-visual-design
 description: "Produce sharp, realistic, professional cozyhollys Facebook/Instagram imagery with deliberate composition, brand consistency and error-free on-image English."
 version: "1.0.0-cozyhollys"
 agent: "Muse AI"
-source_classification: "adapted from owner Muse module 06 plus documented project refinements"
 ---
 
 # SKILL 06 — Premium Christmas Visual Content Design
@@ -43,11 +42,6 @@ With no image tool: return full image prompt and mark BLOCKED_IMAGE_TOOL. With n
 ```text
 Apply christmas-visual-design: create a professional 1080x1350 cozyhollys four-panel Christmas living-room vote for US Facebook. A classic red/gold, B minimalist neutral, C rustic woodland, D elegant champagne/gold. Set exact title 'WHICH CHRISTMAS STYLE ARE YOU?' and labels A/B/C/D in a later typography pass. Add the official logo without redrawing; inspect final text, panel alignment and mobile legibility. Submit for approval only.
 ```
-
-## Provenance
-- Original requirement: **MODULE 06** in [cozyhollys owner Google Doc](https://docs.google.com/document/d/1n-uPTPlRtnk987hRpnvr9T5LUaCE6lwIM-0hfiyVVj0/edit).
-- Expanded editorial/visual/QA rules: project-specific refinements described in [SOURCES_AND_PROVENANCE.md](../../SOURCES_AND_PROVENANCE.md).
-- This is **not an upstream GitHub skill**, nor a certified Muse runtime installation.
 
 ## Hard rules inherited from the master prompt
 

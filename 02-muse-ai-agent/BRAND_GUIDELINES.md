@@ -22,5 +22,3 @@ Proofread exact text before overlay. Generate background clean, composite text i
 ## Product lock
 Product references are authoritative: preserve shape, color variant, number of parts, mounting geometry, scale, lighting, material look and functional motion. Unknown feature = omit claim. Never treat AI-generated rooms/people as genuine customer submissions.
 
-## Provenance
-Derived from the owner's November 17 Muse source document plus additional user-provided cozyhollys image-format/typography requests. Distinct from an official Muse vendor design specification.

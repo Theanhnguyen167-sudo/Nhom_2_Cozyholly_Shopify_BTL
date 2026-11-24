@@ -3,7 +3,6 @@ name: us-social-copywriting
 description: "Write distinct, emotionally engaging American English Christmas captions matching the specific visual without false commercial claims."
 version: "1.0.0-cozyhollys"
 agent: "Muse AI"
-source_classification: "adapted from owner Muse module 05 plus documented project refinements"
 ---
 
 # SKILL 05 — US English Christmas Social Copywriting
@@ -42,11 +41,6 @@ Without verified product/offer information, switch to a noncommercial engagement
 ```text
 Write one publish-ready US-English Facebook caption for cozyhollys based on [VISUAL_DESCRIPTION], content angle [ANGLE], and verified facts [FACTS]. Use a short meaningful first-line hook, natural body, one relevant CTA, 5–8 hashtags including #cozyhollys, accurate alt text, and no unsupported claims.
 ```
-
-## Provenance
-- Original requirement: **MODULE 05** in [cozyhollys owner Google Doc](https://docs.google.com/document/d/1n-uPTPlRtnk987hRpnvr9T5LUaCE6lwIM-0hfiyVVj0/edit).
-- Expanded editorial/visual/QA rules: project-specific refinements described in [SOURCES_AND_PROVENANCE.md](../../SOURCES_AND_PROVENANCE.md).
-- This is **not an upstream GitHub skill**, nor a certified Muse runtime installation.
 
 ## Hard rules inherited from the master prompt
 

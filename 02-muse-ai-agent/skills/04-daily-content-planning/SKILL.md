@@ -3,7 +3,6 @@ name: daily-content-planning
 description: "Plan exactly three distinct original Christmas photo posts balanced for emotion, discussion, value and soft commercial relevance."
 version: "1.0.0-cozyhollys"
 agent: "Muse AI"
-source_classification: "adapted from owner Muse module 04 plus documented project refinements"
 ---
 
 # SKILL 04 — Three-Post Daily Editorial Planning
@@ -41,11 +40,6 @@ If historical records are missing, document unavailability and apply a manual no
 ```text
 Plan exactly three original cozyhollys Christmas photo posts for [DATE] at 03:00, 19:00 and 22:00 Asia/Ho_Chi_Minh. Use three different content pillars, verified source research when available, a novelty check, and owner-review status for each.
 ```
-
-## Provenance
-- Original requirement: **MODULE 04** in [cozyhollys owner Google Doc](https://docs.google.com/document/d/1n-uPTPlRtnk987hRpnvr9T5LUaCE6lwIM-0hfiyVVj0/edit).
-- Expanded editorial/visual/QA rules: project-specific refinements described in [SOURCES_AND_PROVENANCE.md](../../SOURCES_AND_PROVENANCE.md).
-- This is **not an upstream GitHub skill**, nor a certified Muse runtime installation.
 
 ## Hard rules inherited from the master prompt
 

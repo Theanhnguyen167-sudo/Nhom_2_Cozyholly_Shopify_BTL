@@ -3,7 +3,6 @@ name: facebook-auto-publishing
 description: "Schedule and publish only approved unchanged cozyhollys posts, avoid duplicates and report confirmed external outcomes."
 version: "1.0.0-cozyhollys"
 agent: "Muse AI"
-source_classification: "adapted from owner Muse module 08 plus documented project refinements"
 ---
 
 # SKILL 08 — Approved-Only Facebook Scheduling and Reporting
@@ -43,11 +42,6 @@ Missing connector or access: BLOCKED_PUBLISHER, leave owner-review drafts. No co
 ```text
 Process the authorized cozyhollys approval queue for [DATE]. For each approved exact version, verify Page, future slot, immutable hash, media availability and duplicate status. Schedule using only supported official Facebook integration. Confirm external IDs and report status; hold every unapproved, uncertain or revoked item.
 ```
-
-## Provenance
-- Original requirement: **MODULE 08** in [cozyhollys owner Google Doc](https://docs.google.com/document/d/1n-uPTPlRtnk987hRpnvr9T5LUaCE6lwIM-0hfiyVVj0/edit).
-- Expanded editorial/visual/QA rules: project-specific refinements described in [SOURCES_AND_PROVENANCE.md](../../SOURCES_AND_PROVENANCE.md).
-- This is **not an upstream GitHub skill**, nor a certified Muse runtime installation.
 
 ## Hard rules inherited from the master prompt
 

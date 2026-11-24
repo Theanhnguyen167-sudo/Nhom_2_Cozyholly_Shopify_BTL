@@ -3,7 +3,6 @@ name: brand-and-fact-lock
 description: "Protect cozyhollys brand identity and prevent unsupported claims before any visual or caption is produced."
 version: "1.0.0-cozyhollys"
 agent: "Muse AI"
-source_classification: "adapted from owner Muse module 01 plus documented project refinements"
 ---
 
 # SKILL 01 — Brand Identity and Fact Lock
@@ -40,11 +39,6 @@ If specifications conflict, keep the conservative documented version and flag co
 ```text
 Apply brand-and-fact-lock to [POST_ID] targeting [PAGE_ID]. Read [PRODUCT_URL/IMAGES/LOGO]. Return a verified fact matrix, exact-product visual lock, brand-compliance constraints and explicit unknowns. Block unsupported product claims and unapproved logo substitutes.
 ```
-
-## Provenance
-- Original requirement: **MODULE 01** in [cozyhollys owner Google Doc](https://docs.google.com/document/d/1n-uPTPlRtnk987hRpnvr9T5LUaCE6lwIM-0hfiyVVj0/edit).
-- Expanded editorial/visual/QA rules: project-specific refinements described in [SOURCES_AND_PROVENANCE.md](../../SOURCES_AND_PROVENANCE.md).
-- This is **not an upstream GitHub skill**, nor a certified Muse runtime installation.
 
 ## Hard rules inherited from the master prompt
 
