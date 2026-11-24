@@ -1,0 +1,53 @@
+name: Import Shopify theme from uploaded ZIP
+on:
+  push:
+    branches:
+      - import/shopify-theme-from-zip-2026-11-25
+    paths:
+      - .github/workflows/import-shopify-theme.yml
+
+permissions:
+  contents: write
+
+jobs:
+  import-theme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout import branch
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: true
+
+      - name: Validate and unpack existing ZIP
+        run: |
+          python3 - <<'PY'
+          from zipfile import ZipFile
+          from pathlib import Path
+          source = Path('cozyhollys-shopify-theme-ready-for-github.zip')
+          assert source.is_file(), 'Expected ZIP not found'
+          with ZipFile(source) as z:
+              names = [x.filename for x in z.infolist() if not x.is_dir()]
+              theme = [n for n in names if n.startswith('04-shopify-website/theme/')]
+              assert len(theme) == 324, f'Expected 324 theme files, got {len(theme)}'
+              assert len(names) == 325, f'Unexpected ZIP contents: {len(names)}'
+              assert all(n.startswith('04-shopify-website/') and not n.startswith('/') and '..' not in Path(n).parts for n in names), 'Unsafe archive path'
+              assert z.testzip() is None, 'Archive CRC failed'
+              z.extractall('.')
+          required = ['assets','blocks','config','layout','locales','sections','snippets','templates']
+          for item in required:
+              assert Path('04-shopify-website/theme',item).is_dir(), f'Missing {item}'
+          print('Validated 324 theme files and all 8 standard folders.')
+          PY
+
+      - name: Commit imported Shopify theme files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- 04-shopify-website/
+          if git diff --cached --quiet; then
+            echo "No new theme files to import."
+          else
+            git commit -m "feat(shopify): import complete exported cozyhollys theme"
+            git push origin HEAD:import/shopify-theme-from-zip-2026-11-25
+          fi
