@@ -13,6 +13,20 @@
 
 ---
 
+## Danh mục sản phẩm nộp BTL
+
+| Yêu cầu của giảng viên | Tài liệu và sản phẩm |
+|---|---|
+| 1. AI Prompt Engineering xây website và AI Agents | [Sidekick](01-shopify-sidekick-agent/MASTER_PROMPT.md) · [Muse AI](02-muse-ai-agent/MASTER_PROMPT.md) · [ChatGPT](03-chatgpt-cozyhollys-agent/MASTER_PROMPT.md) |
+| 2. Bộ AI Skills dùng trong BTL | [Danh mục 22 AI Skills và nguồn tham khảo](AI-SKILLS-INDEX.md) |
+| 3. Dữ liệu báo cáo hệ sinh thái | [19 CSV và báo cáo phân tích](05-ecosystem-analytics/README.md) · [Looker Studio](https://datastudio.google.com/reporting/adb33c92-c034-41be-b081-d925361fd367) |
+| Bổ trợ: mã nguồn website | [Shopify Theme](04-shopify-website/) |
+| Bổ trợ: hồ sơ minh chứng | [Đối chiếu sản phẩm và trạng thái xác minh](06-implementation-evidence/README.md) |
+
+Kỳ báo cáo: 01/10–22/11/2026. Phạm vi: Shopify, hai Facebook Page, Instagram và Meta Ads. Hồ sơ minh chứng phân biệt tài liệu thiết kế, sản phẩm hiện có và các lần thực thi chưa được xác nhận.
+
+---
+
 ## 1. Tổng quan dự án
 
 **cozyhollys** là dự án thương mại điện tử kinh doanh các sản phẩm trang trí Giáng sinh hướng đến thị trường Hoa Kỳ, được xây dựng trên nền tảng Shopify.
@@ -111,6 +125,14 @@ cozyhollys-shopify-theme/
 │   ├── 06-social-comparison/
 │   └── README.md
 │
+├── 06-implementation-evidence/
+│   ├── README.md
+│   ├── 01-website-sidekick.md
+│   ├── 02-muse-social-media.md
+│   ├── 03-chatgpt-video.md
+│   └── 04-performance-evidence.md
+│
+├── AI-SKILLS-INDEX.md
 └── README.md
 ```
 
@@ -129,6 +151,8 @@ Các Agent được phân chia theo chức năng để hỗ trợ từng giai đ
 | Muse AI Master Prompt & Skills | Đã lưu trữ |
 | ChatGPT Creative Agent Prompt & Skills | Đã lưu trữ |
 | AI Workflow Documentation | Đã lưu trữ |
+| [Danh mục AI Skills](AI-SKILLS-INDEX.md) | Đã lưu trữ |
+| [Hồ sơ minh chứng triển khai](06-implementation-evidence/README.md) | Đã lưu trữ; xem giới hạn xác minh |
 | [Báo cáo và dữ liệu hệ sinh thái (01/10–22/11/2026)](05-ecosystem-analytics/README.md) | Đã lưu trữ |
 
 **Lưu ý:** Repository lưu trữ mã nguồn theme xuất từ Shopify và tài liệu cấu hình AI. Các tài liệu này không đồng nghĩa với việc mọi Agent đã được kích hoạt, tích hợp hoặc kiểm thử thành công trong môi trường thực tế.
