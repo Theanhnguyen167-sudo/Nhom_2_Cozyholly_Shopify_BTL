@@ -1,0 +1,239 @@
+,Session country,Session region,Session city,Online store visitors,Sessions
+0,Vietnam,Hanoi,Hanoi,21,74
+1,United States,Illinois,Chicago,7,8
+2,United States,,,5,6
+3,United States,Florida,Miami,5,5
+4,United States,Texas,Houston,5,5
+5,United States,New York,New York,4,4
+6,United States,Minnesota,Minneapolis,4,4
+7,United States,Michigan,Detroit,4,4
+8,United States,Pennsylvania,Philadelphia,4,4
+9,United States,Wisconsin,Milwaukee,4,4
+10,United States,California,Santa Clara,3,4
+11,United States,Arizona,,1,3
+12,United States,California,Los Angeles,3,3
+13,United States,Texas,Dallas,3,3
+14,United States,Texas,San Antonio,3,3
+15,United States,Ohio,Cleveland,3,3
+16,United States,Tennessee,Memphis,3,3
+17,United States,Georgia,Atlanta,3,3
+18,United States,Florida,Bradenton,1,3
+19,Nigeria,Lagos,Lagos,3,3
+20,United States,Michigan,Cassopolis,1,2
+21,United States,Connecticut,Norwalk,1,2
+22,United States,Connecticut,Cheshire,2,2
+23,United Kingdom,England,Wembley,2,2
+24,United States,Louisiana,Monroe,1,2
+25,United States,Nebraska,Omaha,2,2
+26,United States,Missouri,Kansas City,2,2
+27,United States,California,Clovis,2,2
+28,United States,Colorado,Denver,2,2
+29,United States,Arizona,Tucson,2,2
+30,India,Maharashtra,Mumbai,2,2
+31,United States,Florida,Palm Coast,2,2
+32,United States,Illinois,,2,2
+33,United States,New York,Queens,2,2
+34,China,,,2,2
+35,United States,Texas,Austin,2,2
+36,United States,District of Columbia,Washington,2,2
+37,United States,New Jersey,Neptune City,1,2
+38,United States,Utah,Salt Lake City,2,2
+39,United States,Illinois,Rockford,2,2
+40,United States,New York,Brooklyn,2,2
+41,United States,Connecticut,New Milford,2,2
+42,Taiwan,Taipei City,Taipei,1,1
+43,United States,New Hampshire,Merrimack,1,1
+44,Japan,Tokyo,Nakano City,1,1
+45,United States,Michigan,Charlevoix,1,1
+46,Vietnam,Ho Chi Minh,Ho Chi Minh City,1,1
+47,United States,Oklahoma,Cushing,1,1
+48,United States,Illinois,Broadview,1,1
+49,United States,Florida,Cape Coral,1,1
+50,Vietnam,Hải Dương Province,Hải Dương,1,1
+51,United States,Tennessee,Jackson,1,1
+52,United States,Virginia,Harrisonburg,1,1
+53,United States,Oregon,West Linn,1,1
+54,United States,Florida,Vero Beach,1,1
+55,United States,New York,Walton,1,1
+56,United States,Colorado,Parker,1,1
+57,United States,Arizona,Phoenix,1,1
+58,Finland,Uusimaa,Helsinki,1,1
+59,United States,Louisiana,Laplace,1,1
+60,United States,Texas,Arlington,1,1
+61,United States,Hawaii,Kapolei,1,1
+62,United States,Illinois,Rushville,1,1
+63,United States,Alabama,Lanett,1,1
+64,Germany,North Rhine-Westphalia,Cologne,1,1
+65,United States,Mississippi,Shubuta,1,1
+66,United States,Minnesota,Waite Park,1,1
+67,United States,Pennsylvania,Oxford,1,1
+68,United States,Missouri,St Louis,1,1
+69,United States,Texas,Fort Worth,1,1
+70,United States,Pennsylvania,Warrington,1,1
+71,United States,Indiana,Portage,1,1
+72,United States,Oregon,Portland,1,1
+73,United States,Florida,Riverview,1,1
+74,United States,Nebraska,Hickman,1,1
+75,United States,Ohio,Youngstown,1,1
+76,United States,Michigan,Niles,1,1
+77,United States,New Jersey,Newark,1,1
+78,United States,North Carolina,Fayetteville,1,1
+79,United States,Texas,Bryan,1,1
+80,United States,California,San Diego,1,1
+81,United States,Michigan,Flint,1,1
+82,United States,Colorado,Aurora,1,1
+83,United States,New Hampshire,Derry,1,1
+84,United States,Louisiana,Denham Springs,1,1
+85,United States,South Carolina,Rock Hill,1,1
+86,India,Tamil Nadu,Coimbatore,1,1
+87,United States,Illinois,Melrose Park,1,1
+88,Philippines,Central Visayas,Cebu City,1,1
+89,United States,California,San Bernardino,1,1
+90,United States,California,San Francisco,1,1
+91,United States,Texas,Livingston,1,1
+92,Bolivia,La Paz Department,La Paz,1,1
+93,United States,Tennessee,Smyrna,1,1
+94,United States,Maine,Dover-Foxcroft,1,1
+95,United States,Texas,Irving,1,1
+96,United States,New York,Hoosick Falls,1,1
+97,United States,Michigan,North Branch,1,1
+98,United States,South Carolina,Walterboro,1,1
+99,United States,Massachusetts,Revere,1,1
+100,United States,California,Twentynine Palms,1,1
+101,United States,Pennsylvania,Hazleton,1,1
+102,United States,California,Whittier,1,1
+103,United States,Pennsylvania,Coraopolis,1,1
+104,United States,Iowa,Clear Lake,1,1
+105,United States,Florida,Fort Myers,1,1
+106,United States,Ohio,Toledo,1,1
+107,United States,Wisconsin,Mount Hope,1,1
+108,United States,North Carolina,Lexington,1,1
+109,United States,Minnesota,Saint Paul,1,1
+110,United States,California,Sylmar,1,1
+111,United States,Alabama,Gadsden,1,1
+112,United States,Ohio,Lorain,1,1
+113,United States,Michigan,Walkerville,1,1
+114,United States,Texas,New Braunfels,1,1
+115,United States,Tennessee,Crossville,1,1
+116,United States,Alabama,Anniston,1,1
+117,United States,Oklahoma,Oklahoma City,1,1
+118,United States,Texas,Yantis,1,1
+119,United States,Kentucky,Louisville,1,1
+120,United States,Alaska,Anchorage,1,1
+121,United States,New Mexico,Artesia,1,1
+122,United States,North Carolina,Raleigh,1,1
+123,United States,Washington,Oak Harbor,1,1
+124,United States,Texas,Bedford,1,1
+125,United States,Wisconsin,,1,1
+126,United States,California,Santa Maria,1,1
+127,United States,Virginia,Henrico,1,1
+128,United States,Georgia,Acworth,1,1
+129,United States,Connecticut,Windsor,1,1
+130,United States,New York,Port Chester,1,1
+131,United States,Arizona,Chandler,1,1
+132,United States,Florida,Spring Hill,1,1
+133,United States,Minnesota,Burnsville,1,1
+134,United States,Texas,Spring,1,1
+135,United States,North Carolina,Selma,1,1
+136,United States,Wisconsin,Waterford,1,1
+137,United States,Montana,Butte,1,1
+138,United States,Texas,Frisco,1,1
+139,United States,Florida,Pensacola,1,1
+140,United States,Maine,West Corinth,1,1
+141,United States,Ohio,East Palestine,1,1
+142,Canada,New Brunswick,Bathurst,1,1
+143,Sweden,Stockholm County,Södertälje,1,1
+144,United States,Massachusetts,Lynn,1,1
+145,United States,Virginia,Reston,1,1
+146,United States,Alabama,,1,1
+147,United States,Michigan,Holland,1,1
+148,United States,Illinois,Round Lake,1,1
+149,United States,Pennsylvania,Sharon Hill,1,1
+150,United States,New Hampshire,Pembroke,1,1
+151,United States,Louisiana,New Orleans,1,1
+152,United States,California,Hawthorne,1,1
+153,United States,Colorado,Thornton,1,1
+154,United States,Virginia,Farmville,1,1
+155,United States,Pennsylvania,Finleyville,1,1
+156,United States,California,Patterson,1,1
+157,United States,North Carolina,Waxhaw,1,1
+158,United States,California,Sunland,1,1
+159,United States,West Virginia,Bridgeport,1,1
+160,United States,Michigan,Oak Park,1,1
+161,Canada,Ontario,Malton,1,1
+162,United States,Michigan,Howell,1,1
+163,United States,Illinois,Roxana,1,1
+164,United States,Texas,Burnet,1,1
+165,United States,Florida,Gulf Breeze,1,1
+166,United States,Kentucky,London,1,1
+167,United States,Iowa,Dubuque,1,1
+168,United States,Indiana,Indianapolis,1,1
+169,United States,New Jersey,East Rutherford,1,1
+170,United States,New Jersey,Toms River,1,1
+171,United States,Kentucky,Owensboro,1,1
+172,United States,Pennsylvania,Camp Hill,1,1
+173,United States,New York,Monroe,1,1
+174,United States,Nebraska,Hastings,1,1
+175,United States,Florida,Satellite Beach,1,1
+176,United States,Pennsylvania,Reading,1,1
+177,United States,Missouri,Neosho,1,1
+178,United States,Tennessee,Unicoi,1,1
+179,United States,Texas,Manor,1,1
+180,United States,Pennsylvania,York,1,1
+181,United States,New York,Schoharie,1,1
+182,United States,Iowa,Burlington,1,1
+183,United States,North Dakota,Minot,1,1
+184,United States,Kansas,Wichita,1,1
+185,United States,Minnesota,Rosemount,1,1
+186,United States,California,Alhambra,1,1
+187,United States,Illinois,Robinson,1,1
+188,United States,Oregon,Sandy,1,1
+189,United States,Wisconsin,Rhinelander,1,1
+190,United States,Alabama,Brewton,1,1
+191,United States,South Carolina,Irmo,1,1
+192,United States,Louisiana,Prairieville,1,1
+193,United States,South Carolina,Myrtle Beach,1,1
+194,United States,New Mexico,Albuquerque,1,1
+195,United States,California,Pittsburg,1,1
+196,United States,New York,Amsterdam,1,1
+197,United States,Minnesota,Moorhead,1,1
+198,United States,California,Fremont,1,1
+199,United States,Texas,Lamesa,1,1
+200,United States,California,San Jose,1,1
+201,United States,Texas,Laredo,1,1
+202,United States,Louisiana,Kenner,1,1
+203,United States,California,Oroville,1,1
+204,United States,Florida,Margate,1,1
+205,United States,North Carolina,Leland,1,1
+206,Canada,British Columbia,Vancouver,1,1
+207,United States,New York,Buffalo,1,1
+208,United States,New Jersey,Union,1,1
+209,United States,Michigan,Deford,1,1
+210,United States,South Carolina,Columbia,1,1
+211,United States,Pennsylvania,Erie,1,1
+212,United States,New Jersey,Sewell,1,1
+213,United States,Iowa,Bayard,1,1
+214,United States,Pennsylvania,New Providence,1,1
+215,United States,Arkansas,Harrison,1,1
+216,United States,Minnesota,Benson,1,1
+217,United States,California,Thousand Oaks,1,1
+218,United States,Illinois,Harvard,1,1
+219,United States,Florida,Valrico,1,1
+220,United States,Tennessee,Bon Aqua,1,1
+221,United States,Rhode Island,Providence,1,1
+222,United States,California,Gardena,1,1
+223,United States,Texas,Tyler,1,1
+224,United States,Missouri,Saint Charles,1,1
+225,United States,Nevada,Las Vegas,1,1
+226,United States,South Carolina,Monetta,1,1
+227,United States,Arkansas,Lonoke,1,1
+228,United States,California,Antioch,1,1
+229,United States,North Carolina,Wilmington,1,1
+230,United States,Massachusetts,Holyoke,1,1
+231,United States,California,Indio,1,1
+232,United States,Wisconsin,New Richmond,1,1
+233,United States,Illinois,Bourbonnais,1,1
+234,United States,Florida,San Antonio,1,1
+235,United States,Iowa,Riverside,1,1
+236,United States,New York,Cortlandt Manor,1,1
+237,United States,Alabama,Cullman,1,1
