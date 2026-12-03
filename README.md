@@ -3,6 +3,9 @@
 **Dự án xây dựng website thương mại điện tử và ứng dụng AI Prompt Engineering trong hoạt động kinh doanh, marketing và sản xuất nội dung số.**
 
 🌐 **Website:** https://www.cozyhollys.store  
+📘 **Facebook Page 1:** [Facebook Page 1](https://www.facebook.com/profile.php?id=61594238203429)  
+📘 **Facebook Page 2:** [Facebook Page 2](https://www.facebook.com/profile.php?id=61594506447650)  
+📷 **Instagram:** [@cozyhollys](https://www.instagram.com/cozyhollys/)  
 🛒 **Nền tảng:** Shopify  
 🇺🇸 **Thị trường mục tiêu:** United States  
 🎄 **Ngành hàng:** Christmas Decorations & Holiday Home Decor  
