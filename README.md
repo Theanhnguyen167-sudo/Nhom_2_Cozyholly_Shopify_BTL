@@ -102,6 +102,15 @@ cozyhollys-shopify-theme/
 │   │   └── templates/
 │   └── README.md
 │
+├── 05-ecosystem-analytics/
+│   ├── 01-shopify-analytics/
+│   ├── 02-facebook-page-1/
+│   ├── 03-facebook-page-2/
+│   ├── 04-instagram-analytics/
+│   ├── 05-meta-ads/
+│   ├── 06-social-comparison/
+│   └── README.md
+│
 └── README.md
 ```
 
@@ -120,6 +129,7 @@ Các Agent được phân chia theo chức năng để hỗ trợ từng giai đ
 | Muse AI Master Prompt & Skills | Đã lưu trữ |
 | ChatGPT Creative Agent Prompt & Skills | Đã lưu trữ |
 | AI Workflow Documentation | Đã lưu trữ |
+| [Báo cáo và dữ liệu hệ sinh thái (01/10–22/11/2026)](05-ecosystem-analytics/README.md) | Đã lưu trữ |
 
 **Lưu ý:** Repository lưu trữ mã nguồn theme xuất từ Shopify và tài liệu cấu hình AI. Các tài liệu này không đồng nghĩa với việc mọi Agent đã được kích hoạt, tích hợp hoặc kiểm thử thành công trong môi trường thực tế.
 
