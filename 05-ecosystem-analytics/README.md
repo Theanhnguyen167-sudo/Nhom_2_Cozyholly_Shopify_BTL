@@ -49,7 +49,7 @@ Instagram đóng vai trò tạo nhận biết; Facebook 1 có tín hiệu tươn
 
 - [Shopify](01-shopify-analytics/): 14 bảng CSV xuất từ workbook nguồn, bao gồm conversion breakdown, conversion over time, gross sales, orders, devices, referrers, products, total sales, funnel, location, sessions, social referrer sales, dashboard summary và funnel summary. Hai bảng conversion đầu có nội dung giống nhau trong bản xuất, giữ nguyên để bảo toàn nguồn.
 - [Facebook 1](02-facebook-page-1/daily-insights.csv), [Facebook 2](03-facebook-page-2/daily-insights.csv), [Instagram](04-instagram-analytics/daily-insights.csv): 53 dòng mỗi kênh.
-- [Meta Ads](05-meta-ads/table-01.csv): 4 dòng chiến dịch.
+- [Meta Ads](05-meta-ads/campaign-performance.csv): 4 dòng chiến dịch.
 - [So sánh 3 kênh](06-social-comparison/daily-three-channels.csv): 159 dòng.
 - [Looker Studio](https://datastudio.google.com/reporting/adb33c92-c034-41be-b081-d925361fd367): dashboard của nhóm. Chủ sở hữu cần kiểm tra quyền chia sẻ trước khi công khai.
 
