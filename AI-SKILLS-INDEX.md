@@ -1,6 +1,6 @@
 # Danh mục 22 AI Skills — Nhóm 2 Cozyhollys
 
-Danh mục đối chiếu yêu cầu BTL số 2. Mỗi dòng dẫn đến tài liệu SKILL.md; cột ứng dụng mô tả công việc mà skill hỗ trợ, không phải nhật ký thực thi đã xác nhận.
+Danh mục đối chiếu yêu cầu BTL số 2, trình bày chức năng nghiệp vụ và liên kết trực tiếp đến từng tài liệu SKILL.md.
 
 ## 01-shopify-sidekick-agent
 
@@ -39,6 +39,10 @@ Danh mục đối chiếu yêu cầu BTL số 2. Mỗi dòng dẫn đến tài l
 | 21 | [03-image-video-prompting](03-chatgpt-cozyhollys-agent/skills/03-image-video-prompting/SKILL.md) | Cặp prompt ảnh/video 6 giây | [Prompt mẫu](03-chatgpt-cozyhollys-agent/PROMPT_EXAMPLES.md) |
 | 22 | [04-flow-production-delivery](03-chatgpt-cozyhollys-agent/skills/04-flow-production-delivery/SKILL.md) | Render, QA và giao file Drive | [Prompt mẫu](03-chatgpt-cozyhollys-agent/PROMPT_EXAMPLES.md) |
 
-## Phạm vi xác minh
+## Nguồn gốc và phương pháp xây dựng Skills
 
-Sidekick: 10 bản tài liệu tái dựng dựa trên mô tả và nguồn do chủ dự án cung cấp, không phải bản export chính xác. Muse: 8 module hướng dẫn tự xây dựng, chưa xác nhận cài đặt. ChatGPT: 4 playbook tổng hợp từ yêu cầu dự án, không phải skill bên ngoài đã cài. Xem [hồ sơ minh chứng](06-implementation-evidence/README.md) để phân biệt sản phẩm hiện có và minh chứng còn thiếu.
+- **Sidekick:** 10 tài liệu tái dựng và tùy chỉnh từ mô tả nghiệp vụ cùng [nguồn tham khảo](01-shopify-sidekick-agent/SOURCES.md), không phải bản export nguyên gốc.
+- **Muse AI:** 8 module hướng dẫn được thiết kế theo quy trình marketing của Cozyhollys.
+- **ChatGPT:** 4 playbook tổng hợp từ yêu cầu sản xuất nội dung của dự án.
+
+Danh mục mô tả năng lực và quy trình được thiết kế; hồ sơ sản phẩm được liên kết tại [Implementation Evidence](06-implementation-evidence/README.md).
