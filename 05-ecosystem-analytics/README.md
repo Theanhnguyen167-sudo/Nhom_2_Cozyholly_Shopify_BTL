@@ -1,6 +1,6 @@
 # NHÓM 2 — Báo cáo dữ liệu hệ sinh thái Cozyhollys
 
-**Kỳ báo cáo:** 01/10–22/11/2026 (53 ngày). Website: cozyhollys.store. Phạm vi: Shopify, Facebook 1, Facebook 2, Instagram, Meta Ads. Không bao gồm GA4 theo yêu cầu nhóm.
+**Kỳ báo cáo:** 01/10–22/11/2026 (53 ngày). Website: cozyhollys.store. Phạm vi: Shopify, Facebook 1, Facebook 2, Instagram, Meta Ads. 
 
 ## 1. Kết quả website
 
@@ -16,7 +16,7 @@
 | Reached checkout | 22 (5.66%) |
 | Completed checkout | 2 (0.51%) |
 
-Nguồn Shopify ghi 1 đơn ngày 17/11 có gross sales $60 và discounts -$60, net sales bằng 0; 4 đơn còn lại tạo $59.96, tương ứng $14.99/đơn. Không suy diễn trạng thái hủy từ trường discounts. Số đơn và số phiên hoàn tất checkout là hai chỉ số khác nhau. 248/389 phiên (63.75%) tập trung vào 21–22/11. Mobile chiếm 270/309 lượt khách phân theo thiết bị (87.38%); đây không phải tỷ lệ sessions. Sản phẩm rèm LED tạo toàn bộ $59.96 doanh thu thuần ghi nhận.
+Nguồn Shopify ghi 1 đơn ngày 17/11 có gross sales $60 và discounts -$60, net sales bằng 0; 4 đơn còn lại tạo $59.96, tương ứng $14.99/đơn. Trường discounts phản ánh khoản giảm giá, không xác định trạng thái hủy đơn. Số đơn và số phiên hoàn tất checkout là hai chỉ số khác nhau. 248/389 phiên (63.75%) tập trung vào 21–22/11. Mobile chiếm 270/309 lượt khách phân theo thiết bị (87.38%); đây không phải tỷ lệ sessions. Sản phẩm rèm LED tạo toàn bộ $59.96 doanh thu thuần ghi nhận.
 
 ## 2. Mạng xã hội
 
@@ -39,7 +39,7 @@ Tổng lượt xem 69,222; tổng tương tác 2,241; tổng truy cập trang 54
 | Tương tác rèm LED | 7.22 | 946 | 823 | 272 tương tác |
 | Sale rèm LED | 18.88 | 2,475 | 2,241 | 279 landing page views |
 
-Tổng chi phí $36.80; tổng impressions 5,080; CPM tổng hợp $7.24. Không cộng reach từng chiến dịch thành reach duy nhất. Chiến dịch Sale ghi nhận 293 link clicks, không có số purchase được xác nhận trong bảng quảng cáo. Không quy toàn bộ doanh thu Shopify cho quảng cáo hoặc tính ROAS khi chưa có attribution mua hàng. Khoảng ngày của file quảng cáo ngắn hơn kỳ báo cáo chung.
+Tổng chi phí $36.80; tổng impressions 5,080; CPM tổng hợp $7.24. Reach được trình bày riêng theo chiến dịch. Chiến dịch Sale ghi nhận 293 link clicks, không có số purchase được xác nhận trong bảng quảng cáo. Không quy toàn bộ doanh thu Shopify cho quảng cáo hoặc tính ROAS khi chưa có attribution mua hàng. Khoảng ngày của file quảng cáo ngắn hơn kỳ báo cáo chung.
 
 ## 4. Nhận xét và đề xuất
 
@@ -51,6 +51,6 @@ Instagram đóng vai trò tạo nhận biết; Facebook 1 có tín hiệu tươn
 - [Facebook 1](02-facebook-page-1/facebook-page-1-data-summary.csv), [Facebook 2](03-facebook-page-2/facebook-page-2-data-summary.csv), [Instagram](04-instagram-analytics/instagram-data-summary.csv): 53 dòng mỗi kênh.
 - [Meta Ads](05-meta-ads/meta-ads-data-summary.csv): 4 dòng chiến dịch.
 - [So sánh 3 kênh](06-social-comparison/three-channel-data-summary.csv): 159 dòng.
-- [Looker Studio](https://datastudio.google.com/reporting/adb33c92-c034-41be-b081-d925361fd367): dashboard của nhóm. Chủ sở hữu cần kiểm tra quyền chia sẻ trước khi công khai.
+- [Looker Studio](https://datastudio.google.com/reporting/adb33c92-c034-41be-b081-d925361fd367): dashboard của nhóm. 
 
-Dữ liệu lưu dưới dạng CSV UTF-8 để đọc trực tiếp trên GitHub; không phải bản sao nhị phân Excel gốc. Các bảng Shopify có cột kỳ trước để đối chiếu, không tính vào KPI kỳ chính. Không bao gồm dữ liệu cá nhân khách hàng, GA4 hay dữ liệu ngoài phạm vi đã xác minh.
+Dữ liệu được chuyển từ bảng nguồn sang CSV UTF-8 để thuận tiện tra cứu trên GitHub. Các bảng Shopify có cột kỳ trước để đối chiếu, không tính vào KPI kỳ chính. Phạm vi lưu trữ là dữ liệu tổng hợp của các kênh nêu trên, không chứa dữ liệu cá nhân khách hàng.
