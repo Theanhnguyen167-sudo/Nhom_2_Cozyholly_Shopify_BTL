@@ -17,5 +17,3 @@
 - [ChatGPT và video](03-chatgpt-video.md)
 - [Kết quả đo lường](04-performance-evidence.md)
 
-## Minh chứng bổ sung khi có
-Ảnh chụp màn hình thật, prompt đã gửi, đầu ra thực tế, thời điểm và link bài đăng/video được phép chia sẻ. Che thông tin khách hàng, token, tài khoản và tài liệu riêng tư. Không tạo ảnh giả hoặc điền trạng thái đã chạy khi chưa có bằng chứng.
