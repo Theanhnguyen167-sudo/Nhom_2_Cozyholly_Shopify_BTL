@@ -8,4 +8,4 @@
 
 **Tiêu chí nghiệm thu:** khớp khung hình đầu, đúng sản phẩm, đúng hành động, 9:16, 6 giây; xác minh file MP4 và link Drive khi có.
 
-**Trạng thái:** prompt minh họa đã lưu; không phải bằng chứng đã render. Cần bổ sung video nguồn được phép chia sẻ, scene map thực tế và MP4 đầu ra để chứng minh một lần chạy hoàn chỉnh.
+**Trạng thái:** prompt minh họa đã lưu; không phải bằng chứng đã render.
