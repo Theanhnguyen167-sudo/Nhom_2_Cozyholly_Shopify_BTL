@@ -6,6 +6,5 @@
 
 **Sản phẩm đo lường hiện có:** [Facebook 1](../05-ecosystem-analytics/02-facebook-page-1/facebook-page-1-data-summary.csv), [Facebook 2](../05-ecosystem-analytics/03-facebook-page-2/facebook-page-2-data-summary.csv), [Instagram](../05-ecosystem-analytics/04-instagram-analytics/instagram-data-summary.csv).
 
-**Minh chứng cần đối chiếu:** một bài đăng thật cùng prompt, ảnh, caption, phê duyệt và permalink. Không gán tổng lượt xem của các kênh cho Muse khi chưa có log xác nhận.
 
 **Trạng thái:** có tài liệu thiết kế Agent và dữ liệu kênh; chưa xác nhận cơ chế đăng tự động đã hoạt động.
