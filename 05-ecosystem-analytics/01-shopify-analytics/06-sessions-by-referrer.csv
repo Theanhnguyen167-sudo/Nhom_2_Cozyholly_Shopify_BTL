@@ -1,0 +1,246 @@
+,Referrer source,Referrer name,Session city,Online store visitors,Sessions
+0,direct,,Hanoi,13,60
+1,social,facebook,,10,13
+2,social,facebook,Hanoi,5,8
+3,social,facebook,Chicago,7,7
+4,social,facebook,Houston,5,5
+5,unknown,shopify,Hanoi,3,4
+6,social,facebook,Miami,4,4
+7,social,facebook,Minneapolis,4,4
+8,social,facebook,Philadelphia,4,4
+9,social,facebook,San Antonio,4,4
+10,social,facebook,Detroit,4,4
+11,social,facebook,Santa Clara,3,4
+12,social,facebook,Milwaukee,4,4
+13,social,facebook,New York,3,3
+14,social,facebook,Los Angeles,3,3
+15,social,facebook,Monroe,2,3
+16,social,facebook,Cleveland,3,3
+17,social,facebook,Atlanta,3,3
+18,social,facebook,Memphis,3,3
+19,social,facebook,Dallas,3,3
+20,social,facebook,Bradenton,1,3
+21,social,facebook,Cassopolis,1,2
+22,direct,,Lagos,2,2
+23,social,facebook,Salt Lake City,2,2
+24,social,facebook,Tucson,2,2
+25,social,facebook,Brooklyn,2,2
+26,social,facebook,Cheshire,2,2
+27,social,facebook,Denver,2,2
+28,social,facebook,Queens,2,2
+29,direct,,Mumbai,2,2
+30,social,facebook,Kansas City,2,2
+31,direct,,,2,2
+32,social,facebook,New Milford,2,2
+33,social,facebook,Neptune City,1,2
+34,social,facebook,Rockford,2,2
+35,social,facebook,Norwalk,1,2
+36,social,facebook,Omaha,2,2
+37,social,facebook,Toledo,1,1
+38,social,facebook,Buffalo,1,1
+39,unknown,shopify,Ho Chi Minh City,1,1
+40,social,facebook,Melrose Park,1,1
+41,social,facebook,Harvard,1,1
+42,social,facebook,North Branch,1,1
+43,direct,,Spring,1,1
+44,social,facebook,Rock Hill,1,1
+45,social,facebook,Dubuque,1,1
+46,social,facebook,Niles,1,1
+47,social,facebook,Waite Park,1,1
+48,social,facebook,Livingston,1,1
+49,social,facebook,Merrimack,1,1
+50,social,facebook,Reston,1,1
+51,social,facebook,Neosho,1,1
+52,social,facebook,Acworth,1,1
+53,social,facebook,Myrtle Beach,1,1
+54,social,facebook,St Louis,1,1
+55,social,facebook,Waxhaw,1,1
+56,social,facebook,Anniston,1,1
+57,social,facebook,Unicoi,1,1
+58,social,facebook,Burnet,1,1
+59,social,facebook,Rhinelander,1,1
+60,social,facebook,Newark,1,1
+61,social,facebook,Wembley,1,1
+62,social,facebook,Cullman,1,1
+63,social,facebook,Lexington,1,1
+64,social,facebook,Bourbonnais,1,1
+65,social,facebook,Laplace,1,1
+66,social,facebook,Wilmington,1,1
+67,direct,,Miami,1,1
+68,social,facebook,Cushing,1,1
+69,search,google,Hanoi,1,1
+70,social,facebook,Whittier,1,1
+71,social,instagram,New York,1,1
+72,direct,,Vancouver,1,1
+73,social,facebook,Harrison,1,1
+74,social,facebook,Robinson,1,1
+75,social,facebook,San Jose,1,1
+76,social,facebook,Indio,1,1
+77,search,yahoo!,Cologne,1,1
+78,social,facebook,Chandler,1,1
+79,social,facebook,Walterboro,1,1
+80,social,facebook,Fort Myers,1,1
+81,social,facebook,Reading,1,1
+82,social,facebook,York,1,1
+83,social,facebook,Bayard,1,1
+84,social,facebook,Revere,1,1
+85,social,facebook,Saint Paul,1,1
+86,social,facebook,Thornton,1,1
+87,social,facebook,Hastings,1,1
+88,social,facebook,Denham Springs,1,1
+89,social,facebook,Pembroke,1,1
+90,social,facebook,Riverside,1,1
+91,social,facebook,San Francisco,1,1
+92,social,facebook,New Braunfels,1,1
+93,social,facebook,Camp Hill,1,1
+94,social,facebook,Coraopolis,1,1
+95,social,facebook,Sharon Hill,1,1
+96,social,facebook,Thousand Oaks,1,1
+97,social,facebook,Bon Aqua,1,1
+98,social,facebook,Youngstown,1,1
+99,social,facebook,Oak Harbor,1,1
+100,social,facebook,Erie,1,1
+101,social,facebook,Waterford,1,1
+102,social,facebook,Dover-Foxcroft,1,1
+103,social,facebook,Spring Hill,1,1
+104,social,facebook,Gardena,1,1
+105,social,facebook,Yantis,1,1
+106,social,facebook,Parker,1,1
+107,social,facebook,Saint Charles,1,1
+108,social,facebook,Moorhead,1,1
+109,social,facebook,Lorain,1,1
+110,social,facebook,Manor,1,1
+111,social,facebook,Holyoke,1,1
+112,social,facebook,Deford,1,1
+113,social,facebook,Fort Worth,1,1
+114,social,facebook,Windsor,1,1
+115,social,facebook,Hải Dương,1,1
+116,social,facebook,Lanett,1,1
+117,social,instagram,Palm Coast,1,1
+118,social,facebook,Farmville,1,1
+119,social,facebook,Lamesa,1,1
+120,social,facebook,Sandy,1,1
+121,,,Helsinki,1,1
+122,social,facebook,Aurora,1,1
+123,social,facebook,Malton,1,1
+124,direct,,Chicago,1,1
+125,social,facebook,Lynn,1,1
+126,social,facebook,Benson,1,1
+127,social,facebook,Sewell,1,1
+128,social,facebook,Hoosick Falls,1,1
+129,social,facebook,Henrico,1,1
+130,social,facebook,Pittsburg,1,1
+131,social,facebook,San Bernardino,1,1
+132,social,facebook,Minot,1,1
+133,social,facebook,Flint,1,1
+134,social,facebook,Twentynine Palms,1,1
+135,social,facebook,Valrico,1,1
+136,social,facebook,Clovis,1,1
+137,social,facebook,Selma,1,1
+138,social,facebook,Phoenix,1,1
+139,social,facebook,New Richmond,1,1
+140,social,facebook,Frisco,1,1
+141,social,instagram,Clovis,1,1
+142,social,facebook,Owensboro,1,1
+143,social,facebook,Oroville,1,1
+144,social,facebook,Santa Maria,1,1
+145,social,facebook,Amsterdam,1,1
+146,social,facebook,Broadview,1,1
+147,social,facebook,Mount Hope,1,1
+148,direct,,Wembley,1,1
+149,social,facebook,Gadsden,1,1
+150,social,facebook,London,1,1
+151,search,google,Södertälje,1,1
+152,social,facebook,Clear Lake,1,1
+153,social,facebook,Rosemount,1,1
+154,social,facebook,Raleigh,1,1
+155,social,facebook,Washington,1,1
+156,social,facebook,New Orleans,1,1
+157,social,facebook,Jackson,1,1
+158,social,facebook,Antioch,1,1
+159,social,facebook,Anchorage,1,1
+160,social,facebook,Wichita,1,1
+161,social,facebook,Monetta,1,1
+162,direct,,Washington,1,1
+163,social,facebook,Austin,1,1
+164,social,facebook,Round Lake,1,1
+165,social,facebook,Arlington,1,1
+166,social,facebook,Brewton,1,1
+167,social,facebook,Portage,1,1
+168,social,facebook,Burlington,1,1
+169,social,facebook,Cape Coral,1,1
+170,social,facebook,Warrington,1,1
+171,social,facebook,Cebu City,1,1
+172,social,facebook,Satellite Beach,1,1
+173,social,facebook,La Paz,1,1
+174,social,facebook,Fremont,1,1
+175,social,facebook,Lonoke,1,1
+176,social,facebook,Patterson,1,1
+177,social,facebook,Kapolei,1,1
+178,social,facebook,Indianapolis,1,1
+179,social,facebook,Louisville,1,1
+180,social,facebook,Schoharie,1,1
+181,social,facebook,Sunland,1,1
+182,social,facebook,Providence,1,1
+183,social,facebook,Shubuta,1,1
+184,social,facebook,Palm Coast,1,1
+185,social,facebook,Taipei,1,1
+186,social,facebook,Charlevoix,1,1
+187,social,facebook,Holland,1,1
+188,social,facebook,Bathurst,1,1
+189,social,facebook,Gulf Breeze,1,1
+190,social,facebook,West Linn,1,1
+191,social,facebook,Cortlandt Manor,1,1
+192,social,facebook,Finleyville,1,1
+193,social,facebook,Oxford,1,1
+194,social,facebook,Harrisonburg,1,1
+195,social,facebook,Columbia,1,1
+196,social,facebook,Union,1,1
+197,social,facebook,Fayetteville,1,1
+198,social,facebook,Roxana,1,1
+199,social,facebook,Prairieville,1,1
+200,social,instagram,Austin,1,1
+201,social,facebook,Bryan,1,1
+202,social,facebook,Howell,1,1
+203,social,facebook,New Providence,1,1
+204,social,facebook,East Palestine,1,1
+205,social,facebook,Hickman,1,1
+206,social,facebook,Kenner,1,1
+207,social,facebook,Smyrna,1,1
+208,social,facebook,Oak Park,1,1
+209,social,facebook,Port Chester,1,1
+210,social,facebook,San Diego,1,1
+211,social,facebook,Hawthorne,1,1
+212,social,facebook,Toms River,1,1
+213,social,facebook,Las Vegas,1,1
+214,social,instagram,Lagos,1,1
+215,social,facebook,Riverview,1,1
+216,social,facebook,Irving,1,1
+217,social,facebook,Laredo,1,1
+218,social,facebook,Albuquerque,1,1
+219,social,facebook,East Rutherford,1,1
+220,social,facebook,Derry,1,1
+221,social,facebook,Oklahoma City,1,1
+222,direct,,Nakano City,1,1
+223,social,facebook,Bridgeport,1,1
+224,social,facebook,Burnsville,1,1
+225,social,facebook,Pensacola,1,1
+226,social,facebook,Walkerville,1,1
+227,social,facebook,Leland,1,1
+228,social,facebook,Crossville,1,1
+229,social,facebook,Walton,1,1
+230,social,facebook,Tyler,1,1
+231,social,facebook,Butte,1,1
+232,search,google,Margate,1,1
+233,social,facebook,Artesia,1,1
+234,social,facebook,Rushville,1,1
+235,social,facebook,Portland,1,1
+236,social,facebook,Vero Beach,1,1
+237,social,instagram,Hanoi,1,1
+238,social,facebook,Sylmar,1,1
+239,social,facebook,Alhambra,1,1
+240,social,facebook,West Corinth,1,1
+241,social,facebook,Bedford,1,1
+242,social,facebook,Irmo,1,1
+243,social,facebook,Coimbatore,1,1
+244,social,facebook,Hazleton,1,1
