@@ -21,9 +21,9 @@
 | 2. Bộ AI Skills dùng trong BTL | [Danh mục 22 AI Skills và nguồn tham khảo](AI-SKILLS-INDEX.md) |
 | 3. Dữ liệu báo cáo hệ sinh thái | [19 CSV và báo cáo phân tích](05-ecosystem-analytics/README.md) · [Looker Studio](https://datastudio.google.com/reporting/adb33c92-c034-41be-b081-d925361fd367) |
 | Bổ trợ: mã nguồn website | [Shopify Theme](04-shopify-website/) |
-| Bổ trợ: hồ sơ minh chứng | [Đối chiếu sản phẩm và trạng thái xác minh](06-implementation-evidence/README.md) |
+| Bổ trợ: hồ sơ minh chứng | [Hồ sơ sản phẩm và tài liệu kỹ thuật](06-implementation-evidence/README.md) |
 
-Kỳ báo cáo: 01/10–22/11/2026. Phạm vi: Shopify, hai Facebook Page, Instagram và Meta Ads. Hồ sơ minh chứng phân biệt tài liệu thiết kế, sản phẩm hiện có và các lần thực thi chưa được xác nhận.
+Kỳ báo cáo: 01/10–22/11/2026. Phạm vi: Shopify, hai Facebook Page, Instagram và Meta Ads. Hồ sơ minh chứng liên kết tài liệu kỹ thuật với sản phẩm và dữ liệu dự án.
 
 ---
 
@@ -152,10 +152,10 @@ Các Agent được phân chia theo chức năng để hỗ trợ từng giai đ
 | ChatGPT Creative Agent Prompt & Skills | Đã lưu trữ |
 | AI Workflow Documentation | Đã lưu trữ |
 | [Danh mục AI Skills](AI-SKILLS-INDEX.md) | Đã lưu trữ |
-| [Hồ sơ minh chứng triển khai](06-implementation-evidence/README.md) | Đã lưu trữ; xem giới hạn xác minh |
+| [Hồ sơ minh chứng triển khai](06-implementation-evidence/README.md) | Đã lưu trữ |
 | [Báo cáo và dữ liệu hệ sinh thái (01/10–22/11/2026)](05-ecosystem-analytics/README.md) | Đã lưu trữ |
 
-**Lưu ý:** Repository lưu trữ mã nguồn theme xuất từ Shopify và tài liệu cấu hình AI. Các tài liệu này không đồng nghĩa với việc mọi Agent đã được kích hoạt, tích hợp hoặc kiểm thử thành công trong môi trường thực tế.
+**Phạm vi tài liệu:** Mã nguồn theme xuất từ Shopify, bộ hướng dẫn cấu hình AI, quy trình nghiệp vụ và dữ liệu báo cáo hệ sinh thái.
 
 ## 8. Thông tin dự án
 
